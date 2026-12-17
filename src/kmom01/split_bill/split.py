@@ -1,0 +1,11 @@
+print("Vad är summan på notan?")
+pris = input()
+print("Hur många personer delar på notan?")
+pris = int(pris)
+personer = input()
+personer = int(personer)
+if personer <= 0:
+    print("Det kan inte vara färre än 1 person")
+    exit()
+summa = round(pris / personer, 2)
+print(f"Varje person ska betala {summa:} kronor")
